@@ -45,12 +45,12 @@ A local-first motorsport analytics platform built around Python data ingestion, 
 An industry-sponsored senior design project focused on automating document processing and structured data extraction.
 
 - Built a hybrid extraction pipeline using PDF text extraction, OCR, rule-based parsing, and optional local language-model refinement.
-- Standardized extracted quote data into JSON and CSV to support downstream workflows.
+- Standardized extracted quote fields into JSON and exported filtered tracking records to CSV.
 - Led a senior design team and coordinated technical delivery.
 
 **Stack:** Python, FastAPI, React, Electron, PostgreSQL, OCR
 
-[Explore the extraction workflow](https://github.com/BrandonMKA/Enterprise-Procurement-Automation-Platform#extraction-pipeline)
+[Architecture and extraction workflow](https://github.com/BrandonMKA/Enterprise-Procurement-Automation-Platform#extraction-pipeline) · [Synthetic document-to-JSON example](https://github.com/BrandonMKA/Enterprise-Procurement-Automation-Platform#example-output)
 
 ### Digital Scrapbook
 
